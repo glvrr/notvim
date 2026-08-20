@@ -1,2 +1,2 @@
 # notvim
-Text editor page.
+Standalone vim-like text editor page.
